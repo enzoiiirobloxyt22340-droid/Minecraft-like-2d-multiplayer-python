@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniCraft 2D</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="hudTop">
+    <div id="stats">HP: 100 | Faim: 100</div>
+    <div id="inventory"></div>
+    <div id="hotbar"></div>
+  </div>
+
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="side">
+    <div class="box">
+      <h3>Connexion</h3>
+      <div class="row">
+        <input id="name" maxlength="16" placeholder="Ton pseudo" />
+        <button id="join">Rejoindre</button>
+      </div>
+      <small>ZQSD ou WASD, Espace, clic gauche casser, clic droit poser, E manger.</small>
+    </div>
+
+    <div class="box">
+      <h3>Chat</h3>
+      <div id="chatLog"></div>
+      <div class="row">
+        <input id="chatInput" maxlength="140" placeholder="Message" />
+        <button id="sendChat">Envoyer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/client.js"></script>
+</body>
+</html>

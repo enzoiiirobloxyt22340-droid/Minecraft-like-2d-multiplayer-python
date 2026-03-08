@@ -1,0 +1,119 @@
+﻿:root {
+  --bg: #101418;
+  --panel: #1b222a;
+  --line: #2f3a46;
+  --text: #e8eef7;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 10%, #18202a, #0f1419 45%, #0a0d11);
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  grid-template-rows: auto 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+#hudTop {
+  grid-column: 1 / span 2;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+#game {
+  width: 100%;
+  height: calc(100vh - 90px);
+  background: #8ec5ff;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+#side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.box {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+h3 { margin: 0 0 8px; }
+.row { display: flex; gap: 8px; }
+input, button {
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #11161c;
+  color: var(--text);
+  padding: 8px;
+}
+input { flex: 1; }
+button {
+  cursor: pointer;
+  background: #1d2b38;
+}
+button:hover { background: #24384a; }
+
+#chatLog {
+  height: 280px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: #11161c;
+  font-size: 14px;
+}
+
+#inventory {
+  font-size: 14px;
+  color: #d2dae5;
+}
+
+#hotbar {
+  display: flex;
+  gap: 6px;
+}
+
+.slot {
+  min-width: 74px;
+  border: 1px solid #485869;
+  border-radius: 8px;
+  background: #11161c;
+  padding: 6px 8px;
+  font-size: 13px;
+  color: #d6dfec;
+}
+
+.slot.active {
+  border-color: #e8c56b;
+  box-shadow: 0 0 0 1px #e8c56b inset;
+}
+
+small { color: #9aacbf; }
+
+@media (max-width: 980px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+  }
+  #hudTop {
+    grid-column: 1;
+    grid-template-columns: 1fr;
+  }
+  #game { height: 58vh; }
+}
